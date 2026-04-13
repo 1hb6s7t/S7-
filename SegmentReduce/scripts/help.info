@@ -1,0 +1,14 @@
+Usage: ./custom_opp_xxx.run [options]
+
+Options:
+    --install-path=<path>   Specify the installation path (absolute path required)
+    --quiet                 Run in quiet mode without prompts
+    --help                  Display this help message
+
+Examples:
+    ./custom_opp_xxx.run --install-path=/usr/local/Ascend/opp
+    ./custom_opp_xxx.run --quiet
+
+Environment Variables:
+    ASCEND_OPP_PATH         Default installation path if --install-path is not specified
+    ASCEND_CUSTOM_OPP_PATH  Alternative custom installation path

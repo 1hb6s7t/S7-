@@ -1,0 +1,175 @@
+============================================================
+SegmentReduce 极端边界测试
+============================================================
+
+============================================================
+测试: huge_segmentCount_mostly_empty
+============================================================
+  data.shape: torch.Size([100]), dtype: torch.float32
+  lengths: torch.Size([1004])
+  offsets: None
+  reduce: sum, axis: 0
+  golden.shape: torch.Size([1004])
+  golden min/max/mean: 0.0000/21.1945/0.0498
+  result.shape: torch.Size([1004])
+  result min/max/mean: 0.0000/21.1945/0.0498
+  [PASS]
+
+============================================================
+测试: large_outerNum_batched
+============================================================
+  data.shape: torch.Size([100, 50, 4]), dtype: torch.float32
+  lengths: torch.Size([4])
+  offsets: None
+  reduce: mean, axis: 1
+  [SKIP] PyTorch failed: segment_reduce(): Expected axis to be the last dimension of lengths but got 1.
+
+============================================================
+测试: large_innerNum_stride
+============================================================
+  data.shape: torch.Size([2, 20, 5000]), dtype: torch.float32
+  lengths: torch.Size([3])
+  offsets: None
+  reduce: sum, axis: 1
+  [SKIP] PyTorch failed: segment_reduce(): Expected axis to be the last dimension of lengths but got 1.
+
+============================================================
+测试: many_single_element_segments
+============================================================
+  data.shape: torch.Size([1000]), dtype: torch.float32
+  lengths: torch.Size([999])
+  offsets: None
+  reduce: max, axis: 0
+  [SKIP] PyTorch failed: segment_reduce(): Expected all rows of lengths along axis to sum to data.size(lengths.dim()-1) when !unsafe.
+
+============================================================
+测试: batched_offsets_3d
+============================================================
+  data.shape: torch.Size([10, 100, 8]), dtype: torch.float32
+  lengths: None
+  offsets: torch.Size([10, 4])
+  reduce: mean, axis: 1
+  golden.shape: torch.Size([10, 3, 8])
+  golden min/max/mean: 0.3759/0.6553/0.4994
+  result.shape: torch.Size([10, 3, 8])
+  result min/max/mean: 0.3759/0.6553/0.4994
+  [PASS]
+
+============================================================
+测试: all_empty_segments
+============================================================
+  data.shape: torch.Size([100]), dtype: torch.float32
+  lengths: torch.Size([50])
+  offsets: None
+  reduce: mean, axis: 0
+  [SKIP] PyTorch failed: segment_reduce(): Expected all rows of lengths along axis to sum to data.size(lengths.dim()-1) when !unsafe.
+
+============================================================
+测试: lengths_sum_exceeds_axisSize
+============================================================
+  data.shape: torch.Size([100]), dtype: torch.float32
+  lengths: torch.Size([3])
+  offsets: None
+  reduce: sum, axis: 0
+  [SKIP] PyTorch failed: segment_reduce(): Expected all rows of lengths along axis to sum to data.size(lengths.dim()-1) when !unsafe.
+
+============================================================
+测试: offsets_exceed_axisSize
+============================================================
+  data.shape: torch.Size([100]), dtype: torch.float32
+  lengths: None
+  offsets: torch.Size([4])
+  reduce: sum, axis: 0
+  golden.shape: torch.Size([3])
+  golden min/max/mean: 22.9062/3509756.5000/1655312.1250
+  result.shape: torch.Size([3])
+  result min/max/mean: 0.0000/27.2533/16.7198
+  [FAIL] 2/3 mismatches
+    First error at 1: expected 1456157.25, got 27.253267288208008
+
+============================================================
+测试: axis0_small_axisSize
+============================================================
+  data.shape: torch.Size([2, 1000]), dtype: torch.float32
+  lengths: torch.Size([2])
+  offsets: None
+  reduce: mean, axis: 0
+  golden.shape: torch.Size([2, 1000])
+  golden min/max/mean: 0.0002/0.9990/0.4965
+  result.shape: torch.Size([2, 1000])
+  result min/max/mean: 0.0002/0.9990/0.4965
+  [PASS]
+
+============================================================
+测试: 4d_batched_lengths
+============================================================
+  data.shape: torch.Size([5, 3, 20, 8]), dtype: torch.float32
+  lengths: torch.Size([5, 3, 3])
+  offsets: None
+  reduce: sum, axis: 2
+  golden.shape: torch.Size([5, 3, 3, 8])
+  golden min/max/mean: 0.9530/7.8622/3.3227
+  result.shape: torch.Size([5, 3, 3, 8])
+  result min/max/mean: 0.9530/7.8622/3.3227
+  [PASS]
+
+============================================================
+测试: mixed_segment_lengths
+============================================================
+  data.shape: torch.Size([10000]), dtype: torch.float32
+  lengths: torch.Size([6])
+  offsets: None
+  reduce: mean, axis: 0
+  [SKIP] PyTorch failed: segment_reduce(): Expected all rows of lengths along axis to sum to data.size(lengths.dim()-1) when !unsafe.
+
+============================================================
+测试: prod_with_empty_segments
+============================================================
+  data.shape: torch.Size([100]), dtype: torch.float32
+  lengths: torch.Size([6])
+  offsets: None
+  reduce: prod, axis: 0
+  golden.shape: torch.Size([6])
+  golden min/max/mean: 0.0000/1.0000/0.3333
+  result.shape: torch.Size([6])
+  result min/max/mean: 0.0000/1.0000/0.3333
+  [PASS]
+
+============================================================
+测试: negative_axis
+============================================================
+  data.shape: torch.Size([10, 20, 30]), dtype: torch.float32
+  lengths: torch.Size([2])
+  offsets: None
+  reduce: sum, axis: -2
+  [SKIP] PyTorch failed: segment_reduce(): Expected axis to be the last dimension of lengths but got 1.
+
+============================================================
+测试: fp16_many_segments
+============================================================
+  data.shape: torch.Size([1000]), dtype: torch.float16
+  lengths: torch.Size([100])
+  offsets: None
+  reduce: mean, axis: 0
+  golden.shape: torch.Size([100])
+  golden min/max/mean: 0.3223/0.7939/0.5190
+  result.shape: torch.Size([100])
+  result min/max/mean: 0.3225/0.7944/0.5190
+  [PASS]
+
+============================================================
+测试: single_segment_large_data
+============================================================
+  data.shape: torch.Size([10000]), dtype: torch.float32
+  lengths: torch.Size([1])
+  offsets: None
+  reduce: sum, axis: 0
+  golden.shape: torch.Size([1])
+  golden min/max/mean: 5014.2251/5014.2251/5014.2251
+  result.shape: torch.Size([1])
+  result min/max/mean: 5014.2251/5014.2251/5014.2251
+  [PASS]
+
+============================================================
+极端测试完成
+============================================================

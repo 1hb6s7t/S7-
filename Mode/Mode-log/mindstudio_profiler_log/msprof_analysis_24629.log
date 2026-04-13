@@ -1,0 +1,128 @@
+2026-01-01 20:46:37 [INFO] [24629] [24629] [kernel_parser_worker.cpp:41] Start run KernelParserWorker
+2026-01-01 20:46:37 [INFO] [24629] [24630] [kernel_parser_worker.cpp:53] Start parse hash data
+2026-01-01 20:46:37 [INFO] [24629] [24631] [kernel_parser_worker.cpp:57] Start parse type info data
+2026-01-01 20:46:37 [INFO] [24629] [24630] [kernel_parser_worker.cpp:73] Hash data load from path: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/data
+2026-01-01 20:46:37 [INFO] [24629] [24631] [kernel_parser_worker.cpp:94] Typeinfo data load from path: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/data
+2026-01-01 20:46:37 [INFO] [24629] [24630] [kernel_parser_worker.cpp:76] success get hash data
+2026-01-01 20:46:37 [INFO] [24629] [24630] [kernel_parser_worker.cpp:83] success get hashDbDumper
+2026-01-01 20:46:37 [INFO] [24629] [24630] [db_runner.cpp:45] Start create GeHashInfo
+2026-01-01 20:46:37 [INFO] [24629] [24631] [db_runner.cpp:45] Start create TypeHashInfo
+2026-01-01 20:46:37 [INFO] [24629] [24630] [db_runner.cpp:54] create GeHashInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24630] [db_runner.h:57] Start insert data to GeHashInfo
+2026-01-01 20:46:37 [INFO] [24629] [24631] [db_runner.cpp:54] create TypeHashInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24631] [db_runner.h:57] Start insert data to TypeHashInfo
+2026-01-01 20:46:37 [INFO] [24629] [24631] [db_runner.h:64] insert data to TypeHashInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24631] [base_dumper.h:52] Dump TypeHashInfo data success
+2026-01-01 20:46:37 [INFO] [24629] [24630] [db_runner.h:64] insert data to GeHashInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24630] [base_dumper.h:52] Dump GeHashInfo data success
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:28] HostTraceWorker start
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:28] Group all events start
+2026-01-01 20:46:37 [INFO] [24629] [24634] [time_logger.h:28] Group Kernel start
+2026-01-01 20:46:37 [INFO] [24629] [24635] [time_logger.h:28] Group GraphIdMap start
+2026-01-01 20:46:37 [INFO] [24629] [24638] [time_logger.h:28] Group NodeAttrInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24640] [time_logger.h:28] Group NodeBasicInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24637] [time_logger.h:28] Group FusionOpInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24639] [time_logger.h:28] Group ContextId start
+2026-01-01 20:46:37 [INFO] [24629] [24636] [time_logger.h:28] Group HcclInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24635] [time_logger.h:35] Group GraphIdMap end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24638] [time_logger.h:35] Group NodeAttrInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24633] [time_logger.h:28] Group TensorInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24637] [time_logger.h:35] Group FusionOpInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24635] [time_logger.h:28] Group TaskTrack start
+2026-01-01 20:46:37 [INFO] [24629] [24638] [time_logger.h:28] Group HcclOpInfo start
+2026-01-01 20:46:37 [INFO] [24629] [24639] [time_logger.h:35] Group ContextId end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24636] [time_logger.h:35] Group HcclInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24638] [time_logger.h:35] Group HcclOpInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24640] [time_logger.h:35] Group NodeBasicInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24634] [time_logger.h:35] Group Kernel end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24633] [time_logger.h:35] Group TensorInfo end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24635] [time_logger.h:35] Group TaskTrack end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24629] [event_grouper.cpp:122] After group events, Kernel: 71, GraphId: 0, FusionOp: 0, NodeBasic: 0, NodeAttr: 0, Tensor: 0, ContextId: 0, HcclInfo: 0, TaskTrack: 5, HcclOpInfo: 0, thread: 23929
+2026-01-01 20:46:37 [INFO] [24629] [24629] [event_grouper.cpp:122] After group events, Kernel: 103, GraphId: 0, FusionOp: 0, NodeBasic: 50, NodeAttr: 0, Tensor: 50, ContextId: 0, HcclInfo: 0, TaskTrack: 50, HcclOpInfo: 0, thread: 24434
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:35] Group all events end, cost time = 1 ms
+2026-01-01 20:46:37 [INFO] [24629] [24642] [time_logger.h:28] Dump api data start start
+2026-01-01 20:46:37 [INFO] [24629] [24643] [time_logger.h:28] Dump flip tasks data start start
+2026-01-01 20:46:37 [INFO] [24629] [24650] [time_logger.h:28] Dump model name data start start
+2026-01-01 20:46:37 [INFO] [24629] [24644] [time_logger.h:28] Multi thread build tree start
+2026-01-01 20:46:37 [INFO] [24629] [24643] [db_runner.cpp:45] Start create HostTaskFlip
+2026-01-01 20:46:37 [INFO] [24629] [24642] [db_runner.cpp:45] Start create ApiData
+2026-01-01 20:46:37 [WARN] [24629] [24650] [base_dumper.h:38] Input data is empty, pass dump
+2026-01-01 20:46:37 [INFO] [24629] [24650] [time_logger.h:35] Dump model name data start end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24652] [host_trace_worker.cpp:66] Start multi thread build tree, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24660] [host_trace_worker.cpp:66] Start multi thread build tree, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24652] [event_queue.cpp:70] EventQueue for thread 23929 is empty
+2026-01-01 20:46:37 [INFO] [24629] [24652] [event_queue.cpp:70] EventQueue for thread 23929 is empty
+2026-01-01 20:46:37 [INFO] [24629] [24660] [event_queue.cpp:70] EventQueue for thread 24434 is empty
+2026-01-01 20:46:37 [INFO] [24629] [24660] [event_queue.cpp:70] EventQueue for thread 24434 is empty
+2026-01-01 20:46:37 [INFO] [24629] [24660] [event_queue.cpp:70] EventQueue for thread 24434 is empty
+2026-01-01 20:46:37 [INFO] [24629] [24642] [db_runner.cpp:54] create ApiData success
+2026-01-01 20:46:37 [WARN] [24629] [24642] [api_event_db_dumper.cpp:64] struct_type: ACL_RTS, item_id: 0, id: aclrtSetDevice begin time is 0, it will be filtered out
+2026-01-01 20:46:37 [WARN] [24629] [24662] [tree_builder.cpp:188] No Events, event type: 2, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24661] [tree_builder.cpp:188] No Events, event type: 8, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24664] [tree_builder.cpp:188] No Events, event type: 6, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24662] [tree_builder.cpp:188] No Events, event type: 3, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24643] [db_runner.cpp:54] create HostTaskFlip success
+2026-01-01 20:46:37 [WARN] [24629] [24666] [tree_builder.cpp:188] No Events, event type: 6, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24663] [tree_builder.cpp:230] Add LevelEvents done, threadId = 24434, event type: 2, matchCnt = 50, mismatchCnt = 0 
+2026-01-01 20:46:37 [WARN] [24629] [24662] [tree_builder.cpp:188] No Events, event type: 4, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24665] [tree_builder.cpp:188] No Events, event type: 8, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24642] [db_runner.h:57] Start insert data to ApiData
+2026-01-01 20:46:37 [WARN] [24629] [24664] [tree_builder.cpp:188] No Events, event type: 5, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24666] [tree_builder.cpp:188] No Events, event type: 5, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24643] [db_runner.h:57] Start insert data to HostTaskFlip
+2026-01-01 20:46:37 [WARN] [24629] [24663] [tree_builder.cpp:188] No Events, event type: 3, threadId = 24434
+2026-01-01 20:46:37 [WARN] [24629] [24662] [tree_builder.cpp:188] No Events, event type: 6, threadId = 23929
+2026-01-01 20:46:37 [WARN] [24629] [24662] [tree_builder.cpp:188] No Events, event type: 10, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24663] [tree_builder.cpp:230] Add LevelEvents done, threadId = 24434, event type: 4, matchCnt = 50, mismatchCnt = 0 
+2026-01-01 20:46:37 [WARN] [24629] [24663] [tree_builder.cpp:188] No Events, event type: 6, threadId = 24434
+2026-01-01 20:46:37 [WARN] [24629] [24663] [tree_builder.cpp:188] No Events, event type: 10, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24652] [tree_builder.cpp:69] Build Tree End, ThreadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24660] [tree_builder.cpp:69] Build Tree End, ThreadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24652] [host_trace_worker.cpp:76] Multi thread build tree done, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24660] [host_trace_worker.cpp:76] Multi thread build tree done, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24643] [db_runner.h:64] insert data to HostTaskFlip success
+2026-01-01 20:46:37 [INFO] [24629] [24643] [base_dumper.h:52] Dump HostTaskFlip data success
+2026-01-01 20:46:37 [INFO] [24629] [24644] [time_logger.h:35] Multi thread build tree end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24643] [time_logger.h:35] Dump flip tasks data start end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24644] [time_logger.h:28] Multi thread analyze tree and dump data start
+2026-01-01 20:46:37 [INFO] [24629] [24642] [db_runner.h:64] insert data to ApiData success
+2026-01-01 20:46:37 [INFO] [24629] [24642] [base_dumper.h:52] Dump ApiData data success
+2026-01-01 20:46:37 [INFO] [24629] [24642] [time_logger.h:35] Dump api data start end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24667] [host_trace_worker.cpp:92] Start analyze tree and dump data, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24668] [host_trace_worker.cpp:92] Start analyze tree and dump data, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24667] [time_logger.h:28] Dump CANN data start
+2026-01-01 20:46:37 [INFO] [24629] [24668] [time_logger.h:28] Dump CANN data start
+2026-01-01 20:46:37 [INFO] [24629] [24680] [cann_trace_db_dumper.cpp:208] Empty kernel tasks
+2026-01-01 20:46:37 [INFO] [24629] [24677] [cann_trace_db_dumper.cpp:140] Empty hccl OPs
+2026-01-01 20:46:37 [INFO] [24629] [24678] [time_logger.h:28] Dump host tasks start
+2026-01-01 20:46:37 [INFO] [24629] [24677] [cann_trace_db_dumper.cpp:353] Empty hccl tasks
+2026-01-01 20:46:37 [INFO] [24629] [24684] [time_logger.h:28] Dump host tasks start
+2026-01-01 20:46:37 [INFO] [24629] [24679] [cann_trace_db_dumper.cpp:406] Empty geFusionOps
+2026-01-01 20:46:37 [INFO] [24629] [24681] [time_logger.h:28] DumpOpDesc Start start
+2026-01-01 20:46:37 [INFO] [24629] [24682] [cann_trace_db_dumper.cpp:406] Empty geFusionOps
+2026-01-01 20:46:37 [INFO] [24629] [24678] [db_runner.cpp:45] Start create HostTask
+2026-01-01 20:46:37 [INFO] [24629] [24681] [db_runner.cpp:45] Start create TaskInfo
+2026-01-01 20:46:37 [INFO] [24629] [24684] [db_runner.cpp:45] Start create HostTask
+2026-01-01 20:46:37 [INFO] [24629] [24683] [cann_trace_db_dumper.cpp:140] Empty hccl OPs
+2026-01-01 20:46:37 [INFO] [24629] [24683] [cann_trace_db_dumper.cpp:353] Empty hccl tasks
+2026-01-01 20:46:37 [INFO] [24629] [24681] [db_runner.cpp:54] create TaskInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24678] [db_runner.cpp:54] create HostTask success
+2026-01-01 20:46:37 [INFO] [24629] [24678] [db_runner.h:57] Start insert data to HostTask
+2026-01-01 20:46:37 [INFO] [24629] [24678] [db_runner.h:64] insert data to HostTask success
+2026-01-01 20:46:37 [INFO] [24629] [24678] [time_logger.h:35] Dump host tasks end, cost time = 1 ms
+2026-01-01 20:46:37 [INFO] [24629] [24667] [time_logger.h:35] Dump CANN data end, cost time = 1 ms
+2026-01-01 20:46:37 [INFO] [24629] [24667] [host_trace_worker.cpp:100] Dump cann trace data done, threadId = 23929
+2026-01-01 20:46:37 [INFO] [24629] [24681] [db_runner.h:57] Start insert data to TaskInfo
+2026-01-01 20:46:37 [INFO] [24629] [24684] [db_runner.cpp:54] create HostTask success
+2026-01-01 20:46:37 [INFO] [24629] [24684] [db_runner.h:57] Start insert data to HostTask
+2026-01-01 20:46:37 [INFO] [24629] [24681] [db_runner.h:64] insert data to TaskInfo success
+2026-01-01 20:46:37 [INFO] [24629] [24681] [time_logger.h:35] DumpOpDesc Start end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24684] [db_runner.h:64] insert data to HostTask success
+2026-01-01 20:46:37 [INFO] [24629] [24684] [time_logger.h:35] Dump host tasks end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24668] [time_logger.h:35] Dump CANN data end, cost time = 2 ms
+2026-01-01 20:46:37 [INFO] [24629] [24668] [host_trace_worker.cpp:100] Dump cann trace data done, threadId = 24434
+2026-01-01 20:46:37 [INFO] [24629] [24644] [time_logger.h:35] Multi thread analyze tree and dump data end, cost time = 3 ms
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:28] Dump memcpy info data start start
+2026-01-01 20:46:37 [WARN] [24629] [24629] [base_dumper.h:38] Input data is empty, pass dump
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:35] Dump memcpy info data start end, cost time = 0 ms
+2026-01-01 20:46:37 [INFO] [24629] [24629] [time_logger.h:35] HostTraceWorker end, cost time = 9 ms

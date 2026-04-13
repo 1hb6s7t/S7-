@@ -1,0 +1,183 @@
+2026-01-01 20:46:45 [INFO] [24967] [24967] [export_manager.cpp:119] Start to load data!
+2026-01-01 20:46:45 [INFO] [24967] [24967] [data_processor.cpp:27] HASH_INIT Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [WARN] [24967] [24967] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/ge_logic_stream_info.db.
+2026-01-01 20:46:45 [INFO] [24967] [24967] [hash_init_processor.cpp:55] Init Hash data, dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24967] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/ge_hash.db and GeHashInfo success.
+2026-01-01 20:46:45 [INFO] [24967] [24967] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24967] [db_runner.h:78] Query data success: SELECT hash_key, hash_value FROM GeHashInfo
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.cpp:27] COMMUNICATION Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24971] [data_processor.cpp:27] COMPUTE_TASK_INFO Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24970] [data_processor.cpp:27] TASK Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24969] [data_processor.cpp:27] PMU Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24972] [data_processor.cpp:27] COMMUNICATION_STATISTIC Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24973] [data_processor.cpp:27] OP_STATISTIC Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24975] [data_processor.cpp:27] NPU_MEM Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24974] [data_processor.cpp:27] NPU_MODULE_MEM Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [WARN] [24967] [24972] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/hccl_single_device.db.
+2026-01-01 20:46:45 [INFO] [24967] [24976] [data_processor.cpp:27] API Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24972] [data_processor.h:72] Save COMMUNICATION_STATISTIC data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.cpp:27] FUSION_OP Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [WARN] [24967] [24972] [data_processor.h:74] COMMUNICATION_STATISTIC no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24972] [data_processor.cpp:27] MODEL_NAME Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/ge_model_info.db.
+2026-01-01 20:46:45 [WARN] [24967] [24972] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/ge_model_info.db.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.cpp:27] STEP_TRACE Run. Dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [WARN] [24967] [24968] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/hccl_single_device.db.
+2026-01-01 20:46:45 [WARN] [24967] [24968] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/hccl_single_device.db.
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:61] There are 0 records before COMMUNICATION_TASK_INFO data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:65] There are 0 records after COMMUNICATION_TASK_INFO data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:61] There are 0 records before COMMUNICATION_TASK_INFO data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:65] There are 0 records after COMMUNICATION_TASK_INFO data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:72] Save COMMUNICATION_TASK_INFO data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24970] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/ascend_task.db and AscendTask success.
+2026-01-01 20:46:45 [WARN] [24967] [24968] [data_processor.h:74] COMMUNICATION_TASK_INFO no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24968] [data_processor.h:72] Save COMMUNICATION_OP data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24968] [data_processor.h:74] COMMUNICATION_OP no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24974] [context.cpp:358] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:79] TaskBasedProcess, dir is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB
+2026-01-01 20:46:45 [INFO] [24967] [24971] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/ge_info.db and TaskInfo success.
+2026-01-01 20:46:45 [INFO] [24967] [24973] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/op_counter.db and op_report success.
+2026-01-01 20:46:45 [INFO] [24967] [24971] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24973] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24976] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/host/sqlite/api_event.db and ApiData success.
+2026-01-01 20:46:45 [INFO] [24967] [24976] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24970] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24975] [context.cpp:457] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [INFO] [24967] [24977] [context.cpp:358] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [WARN] [24967] [24975] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/npu_mem.db.
+2026-01-01 20:46:45 [INFO] [24967] [24975] [data_processor.h:72] Save NPU_MEM data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24975] [data_processor.h:74] NPU_MEM no data to inject to dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/trace.db.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:61] There are 0 records before STEP_TRACE data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:65] There are 0 records after STEP_TRACE data filtering.
+2026-01-01 20:46:45 [WARN] [24967] [24974] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/npu_module_mem.db.
+2026-01-01 20:46:45 [INFO] [24967] [24974] [data_processor.h:72] Save NPU_MODULE_MEM data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24974] [data_processor.h:74] NPU_MODULE_MEM no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24977] [context.cpp:358] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/trace.db.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:61] There are 0 records before STEP_TRACE data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:65] There are 0 records after STEP_TRACE data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24969] [data_processor.cpp:54] Check /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/metric_summary.db and MetricSummary success.
+2026-01-01 20:46:45 [INFO] [24967] [24971] [db_runner.h:78] Query data success: SELECT hashid, model_id, op_name, stream_id, task_id, block_dim, mix_block_dim, task_type, op_type, op_flag, batch_id, IFNULL(input_formats, 'NULL'), IFNULL(input_data_types, 'NULL'), IFNULL(input_shapes, 'NULL'), IFNULL(output_formats, 'NULL'), IFNULL(output_data_types, 'NULL'), IFNULL(output_shapes, 'NULL'), device_id, context_id, (case when op_state is 'N/A' then 'N/A' when op_state is '1' then 'dynamic' when op_state is '0' then 'static' end) FROM TaskInfo
+2026-01-01 20:46:45 [INFO] [24967] [24970] [db_runner.h:78] Query data success: SELECT a.start_time, a.duration, a.model_id, a.index_id, a.stream_id, a.task_id, a.context_id,a.batch_id, a.connection_id, a.host_task_type, a.device_task_type FROM AscendTask a WHERE a.device_task_type != 'UNKNOWN'
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:127] GetAndCheckTableColumns.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [context.cpp:358] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.cpp:124] Start get MetricSummary headers
+2026-01-01 20:46:45 [INFO] [24967] [24973] [db_runner.h:78] Query data success: SELECT op_type, core_type, occurrences,  round(total_time/1000.0, 3), round(min/1000.0, 3), round(avg/1000.0, 3), round(max/1000.0, 3), round(ratio, 3) FROM op_report WHERE op_type != 'N/A' and core_type not in ('WRITE_BACK', 'INVALID')
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.cpp:38] Can't find the db, the path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/device_0/sqlite/trace.db.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:61] There are 0 records before STEP_TRACE data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:65] There are 0 records after STEP_TRACE data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:72] Save STEP_TRACE data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24971] [data_processor.h:72] Save COMPUTE_TASK_INFO data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24973] [data_processor.h:72] Save OP_STATISTIC data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.h:74] STEP_TRACE no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24976] [db_runner.h:78] Query data success: SELECT struct_type, id, level, thread_id, item_id, start, end, connection_id FROM ApiData
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:72] Save STEP_TRACE data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.h:74] STEP_TRACE no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24977] [data_processor.h:72] Save STEP_TRACE data into dataInventory
+2026-01-01 20:46:45 [WARN] [24967] [24977] [data_processor.h:74] STEP_TRACE no data to inject to dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.cpp:132] Get MetricSummary columns success
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24970] [data_processor.h:61] There are 55 records before TASK data filtering, filterTime is 1767271589091493000.
+2026-01-01 20:46:45 [INFO] [24967] [24970] [data_processor.h:65] There are 55 records after TASK data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24976] [context.cpp:358] HostFreq is empty, it will be set 1000.0 .
+2026-01-01 20:46:45 [INFO] [24967] [24970] [data_processor.h:72] Save TASK data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_total_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT aic_total_cycles FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mac_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24976] [api_processor.cpp:35] There are 177 records before API data filtering, filterTime is 1767271588876772000.
+2026-01-01 20:46:45 [INFO] [24967] [24976] [api_processor.cpp:49] There are 177 records after API data filtering.
+2026-01-01 20:46:45 [INFO] [24967] [24976] [data_processor.h:72] Save API data into dataInventory
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mac_ratio_extra, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_scalar_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_scalar_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mte1_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mte1_ratio_extra, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mte2_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_mte2_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_fixpipe_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_fixpipe_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aic_icache_miss_rate, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_total_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT aiv_total_cycles FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_vec_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_vec_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_scalar_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_scalar_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_mte2_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_mte2_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_mte3_time, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_mte3_ratio, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT ROUND(aiv_icache_miss_rate, 3) FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT subtask_id FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT stream_id FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT task_id FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:71] Start query data
+2026-01-01 20:46:45 [INFO] [24967] [24969] [db_runner.h:78] Query data success: SELECT batch_id FROM MetricSummary
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:291] FormatTaskBasedData.
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:347] Calculating memory bound...
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:350] can't find memory bound needed column, no memory bound data added.
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:455] Add cube usage
+2026-01-01 20:46:45 [INFO] [24967] [24969] [metric_processor.cpp:446] Get freq (1650) and coreNum (20), path is /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB, deviceId is 0.
+2026-01-01 20:46:45 [INFO] [24967] [24967] [summary_manager.cpp:53] Start exporting summary!
+2026-01-01 20:46:45 [INFO] [24967] [24978] [summary_assembler.h:33] Begin to Assemble OP_SUMMARY data
+2026-01-01 20:46:45 [INFO] [24967] [24982] [summary_assembler.h:33] Begin to Assemble NPU_MEM data
+2026-01-01 20:46:45 [INFO] [24967] [24980] [summary_assembler.h:33] Begin to Assemble OP_STATISTIC data
+2026-01-01 20:46:45 [INFO] [24967] [24979] [summary_assembler.h:33] Begin to Assemble NPU_MODULE_MEM data
+2026-01-01 20:46:45 [INFO] [24967] [24981] [summary_assembler.h:33] Begin to Assemble COMMUNICATION_STATISTIC data
+2026-01-01 20:46:45 [WARN] [24967] [24979] [npu_module_mem_assembler.cpp:41] No data to export npu module memory summary
+2026-01-01 20:46:45 [WARN] [24967] [24981] [comm_statistic_assembler.cpp:53] Communication Statistic data not exist.
+2026-01-01 20:46:45 [WARN] [24967] [24982] [npu_memory_assembler.cpp:32] No data to export npu memory summary
+2026-01-01 20:46:45 [WARN] [24967] [24981] [summary_assembler.h:39] No need to Export COMMUNICATION_STATISTIC data
+2026-01-01 20:46:45 [INFO] [24967] [24980] [csv_writer.cpp:77] Start dump /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_statistic.csv, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24981] [summary_assembler.h:33] Begin to Assemble API data
+2026-01-01 20:46:45 [WARN] [24967] [24982] [summary_assembler.h:39] No need to Export NPU_MEM data
+2026-01-01 20:46:45 [WARN] [24967] [24979] [summary_assembler.h:39] No need to Export NPU_MODULE_MEM data
+2026-01-01 20:46:45 [INFO] [24967] [24982] [summary_assembler.h:33] Begin to Assemble FUSION_OP data
+2026-01-01 20:46:45 [INFO] [24967] [24980] [file.cpp:395] The file not exists: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_statistic_20260101204645.csv.
+2026-01-01 20:46:45 [WARN] [24967] [24982] [fusion_op_assembler.cpp:69] fusion op data not exist.
+2026-01-01 20:46:45 [INFO] [24967] [24979] [summary_assembler.h:33] Begin to Assemble TASK_TIME_SUMMARY data
+2026-01-01 20:46:45 [WARN] [24967] [24982] [summary_assembler.h:39] No need to Export FUSION_OP data
+2026-01-01 20:46:45 [INFO] [24967] [24982] [summary_assembler.h:33] Begin to Assemble STEP_TRACE data
+2026-01-01 20:46:45 [WARN] [24967] [24982] [summary_step_trace_assembler.cpp:59] trainTraceData not exists, can't export step trace data.
+2026-01-01 20:46:45 [WARN] [24967] [24982] [summary_assembler.h:39] No need to Export STEP_TRACE data
+2026-01-01 20:46:45 [INFO] [24967] [24980] [csv_writer.cpp:84] Generate /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_statistic.csv finished, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24980] [summary_assembler.h:36] Assemble and export OP_STATISTIC data success
+2026-01-01 20:46:45 [INFO] [24967] [24979] [csv_writer.cpp:77] Start dump /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/task_time.csv, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24979] [file.cpp:395] The file not exists: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/task_time_20260101204645.csv.
+2026-01-01 20:46:45 [INFO] [24967] [24981] [csv_writer.cpp:77] Start dump /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/api_statistic.csv, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24981] [file.cpp:395] The file not exists: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/api_statistic_20260101204645.csv.
+2026-01-01 20:46:45 [INFO] [24967] [24979] [csv_writer.cpp:84] Generate /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/task_time.csv finished, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24979] [summary_assembler.h:36] Assemble and export TASK_TIME_SUMMARY data success
+2026-01-01 20:46:45 [INFO] [24967] [24981] [csv_writer.cpp:84] Generate /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/api_statistic.csv finished, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24981] [summary_assembler.h:36] Assemble and export API data success
+2026-01-01 20:46:45 [INFO] [24967] [24978] [csv_writer.cpp:77] Start dump /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_summary.csv, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24978] [file.cpp:395] The file not exists: /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_summary_20260101204645.csv.
+2026-01-01 20:46:45 [INFO] [24967] [24978] [csv_writer.cpp:84] Generate /home/ma-user/work/PdistGrad/PROF_000001_20260101204628874_MINCPHDHERDFJORB/mindstudio_profiler_output/op_summary.csv finished, timestamp is 20260101204645.
+2026-01-01 20:46:45 [INFO] [24967] [24978] [summary_assembler.h:36] Assemble and export OP_SUMMARY data success

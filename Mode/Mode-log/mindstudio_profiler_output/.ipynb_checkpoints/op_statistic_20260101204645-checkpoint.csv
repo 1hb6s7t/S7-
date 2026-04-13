@@ -1,0 +1,2 @@
+Device_id,OP Type,Core Type,Count,Total Time(us),Min Time(us),Avg Time(us),Max Time(us),Ratio(%)
+0,PdistGrad,AI_VECTOR_CORE,50,220.8,3.24,4.416,7.74,100

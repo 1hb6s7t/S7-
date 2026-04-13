@@ -1,0 +1,20 @@
+SegmentReduceGrad Custom Operator Package
+==========================================
+
+This package contains the SegmentReduceGrad operator implementation for Ascend NPU.
+
+Installation:
+  ./install.sh [--install-path=<path>]
+
+Options:
+  --install-path=<path>  Specify custom installation path
+  --quiet                Quiet mode, no interactive prompts
+
+Environment Variables:
+  ASCEND_OPP_PATH        Default installation path if --install-path not specified
+  ASCEND_CUSTOM_OPP_PATH Alternative installation path
+
+After installation, set LD_LIBRARY_PATH:
+  export LD_LIBRARY_PATH=$ASCEND_OPP_PATH/vendors/customize/op_api/lib/:$LD_LIBRARY_PATH
+
+

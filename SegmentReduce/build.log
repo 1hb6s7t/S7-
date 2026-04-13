@@ -1,0 +1,100 @@
+/home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -S/home/ma-user/work/SegmentReduce -B/home/ma-user/work/SegmentReduce/build_out --check-build-system CMakeFiles/Makefile.cmake 0
+/home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_progress_start /home/ma-user/work/SegmentReduce/build_out/CMakeFiles /home/ma-user/work/SegmentReduce/build_out//CMakeFiles/progress.marks
+/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+/usr/bin/gmake  -f CMakeFiles/modify_vendor.dir/build.make CMakeFiles/modify_vendor.dir/depend
+/usr/bin/gmake  -f CMakeFiles/gen_version_info.dir/build.make CMakeFiles/gen_version_info.dir/depend
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_op_proto.dir/build.make op_host/CMakeFiles/cust_op_proto.dir/depend
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_optiling.dir/build.make op_host/CMakeFiles/cust_optiling.dir/depend
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_opapi.dir/build.make op_host/CMakeFiles/cust_opapi.dir/depend
+/usr/bin/gmake  -f op_kernel/CMakeFiles/ops_info_gen_ascend910b.dir/build.make op_kernel/CMakeFiles/ops_info_gen_ascend910b.dir/depend
+/usr/bin/gmake  -f op_kernel/CMakeFiles/npu_supported_ops.dir/build.make op_kernel/CMakeFiles/npu_supported_ops.dir/depend
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/CMakeFiles/modify_vendor.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/CMakeFiles/gen_version_info.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/op_host /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/op_host /home/ma-user/work/SegmentReduce/build_out/op_host/CMakeFiles/cust_op_proto.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/op_host /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/op_host /home/ma-user/work/SegmentReduce/build_out/op_host/CMakeFiles/cust_optiling.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/op_host /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/op_host /home/ma-user/work/SegmentReduce/build_out/op_host/CMakeFiles/cust_opapi.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/op_kernel /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/op_kernel /home/ma-user/work/SegmentReduce/build_out/op_kernel/CMakeFiles/npu_supported_ops.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+cd /home/ma-user/work/SegmentReduce/build_out && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_depends "Unix Makefiles" /home/ma-user/work/SegmentReduce /home/ma-user/work/SegmentReduce/op_kernel /home/ma-user/work/SegmentReduce/build_out /home/ma-user/work/SegmentReduce/build_out/op_kernel /home/ma-user/work/SegmentReduce/build_out/op_kernel/CMakeFiles/ops_info_gen_ascend910b.dir/DependInfo.cmake "--color="
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+/usr/bin/gmake  -f CMakeFiles/gen_version_info.dir/build.make CMakeFiles/gen_version_info.dir/build
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_op_proto.dir/build.make op_host/CMakeFiles/cust_op_proto.dir/build
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_optiling.dir/build.make op_host/CMakeFiles/cust_optiling.dir/build
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+/usr/bin/gmake  -f op_host/CMakeFiles/cust_opapi.dir/build.make op_host/CMakeFiles/cust_opapi.dir/build
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+/usr/bin/gmake  -f op_kernel/CMakeFiles/npu_supported_ops.dir/build.make op_kernel/CMakeFiles/npu_supported_ops.dir/build
+/usr/bin/gmake  -f CMakeFiles/modify_vendor.dir/build.make CMakeFiles/modify_vendor.dir/build
+/usr/bin/gmake  -f op_kernel/CMakeFiles/ops_info_gen_ascend910b.dir/build.make op_kernel/CMakeFiles/ops_info_gen_ascend910b.dir/build
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+bash /home/ma-user/work/SegmentReduce/cmake/util/gen_version_info.sh /home/ma-user/Ascend/ascend-toolkit/latest /home/ma-user/work/SegmentReduce/build_out
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[2]: Entering directory '/home/ma-user/work/SegmentReduce/build_out'
+[ 10%] Building CXX object op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_segment_reduce.cpp.o
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /usr/bin/c++ -D_FORTIFY_SOURCE=2 -D_GLIBCXX_USE_CXX11_ABI=0 -Dcust_opapi_EXPORTS -I/home/ma-user/Ascend/ascend-toolkit/latest/include -I/home/ma-user/work/SegmentReduce/op_kernel -fPIC -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -O2 -std=c++11 -fstack-protector-strong -MD -MT op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_segment_reduce.cpp.o -MF CMakeFiles/cust_opapi.dir/__/autogen/aclnn_segment_reduce.cpp.o.d -o CMakeFiles/cust_opapi.dir/__/autogen/aclnn_segment_reduce.cpp.o -c /home/ma-user/work/SegmentReduce/build_out/autogen/aclnn_segment_reduce.cpp
+[ 20%] Generating tbe/op_info_cfg/ai_core/npu_supported_ops.json
+cd /home/ma-user/work/SegmentReduce/build_out/op_kernel && mkdir -p /home/ma-user/work/SegmentReduce/build_out/op_kernel/tbe/op_info_cfg/ai_core
+[ 50%] Generating scripts/install.sh, scripts/upgrade.sh
+[ 50%] Generating tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+[ 50%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/segment_reduce.cpp.o
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[ 60%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o
+cd /home/ma-user/work/SegmentReduce/build_out/op_kernel && mkdir -p /home/ma-user/work/SegmentReduce/build_out/op_kernel/tbe/op_info_cfg/ai_core/ascend910b
+mkdir -p /home/ma-user/work/SegmentReduce/build_out/scripts
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /usr/bin/c++ -DOP_TILING_LIB -D_FORTIFY_SOURCE=2 -D_GLIBCXX_USE_CXX11_ABI=0 -Dcust_optiling_EXPORTS -I/home/ma-user/Ascend/ascend-toolkit/latest/include -I/home/ma-user/work/SegmentReduce/op_kernel -fPIC -fvisibility=hidden -fPIC -fvisibility-inlines-hidden -O2 -std=c++11 -fstack-protector-strong -MD -MT op_host/CMakeFiles/cust_optiling.dir/segment_reduce.cpp.o -MF CMakeFiles/cust_optiling.dir/segment_reduce.cpp.o.d -o CMakeFiles/cust_optiling.dir/segment_reduce.cpp.o -c /home/ma-user/work/SegmentReduce/op_host/segment_reduce.cpp
+[ 70%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/segment_reduce.cpp.o
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /usr/bin/c++ -DOP_PROTO_LIB -D_FORTIFY_SOURCE=2 -D_GLIBCXX_USE_CXX11_ABI=0 -Dcust_op_proto_EXPORTS -I/home/ma-user/Ascend/ascend-toolkit/latest/include -I/home/ma-user/work/SegmentReduce/op_kernel -fPIC -fvisibility=hidden -fPIC -fvisibility-inlines-hidden -O2 -std=c++11 -fstack-protector-strong -MD -MT op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o -MF CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o.d -o CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o -c /home/ma-user/work/SegmentReduce/build_out/autogen/op_proto.cc
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /usr/bin/c++ -DOP_PROTO_LIB -D_FORTIFY_SOURCE=2 -D_GLIBCXX_USE_CXX11_ABI=0 -Dcust_op_proto_EXPORTS -I/home/ma-user/Ascend/ascend-toolkit/latest/include -I/home/ma-user/work/SegmentReduce/op_kernel -fPIC -fvisibility=hidden -fPIC -fvisibility-inlines-hidden -O2 -std=c++11 -fstack-protector-strong -MD -MT op_host/CMakeFiles/cust_op_proto.dir/segment_reduce.cpp.o -MF CMakeFiles/cust_op_proto.dir/segment_reduce.cpp.o.d -o CMakeFiles/cust_op_proto.dir/segment_reduce.cpp.o -c /home/ma-user/work/SegmentReduce/op_host/segment_reduce.cpp
+cp -r /home/ma-user/work/SegmentReduce/scripts/* /home/ma-user/work/SegmentReduce/build_out/scripts/
+cd /home/ma-user/work/SegmentReduce/build_out/op_kernel && /home/ma-user/work/SegmentReduce/cmake/util/gen_ops_filter.sh /home/ma-user/work/SegmentReduce/build_out/autogen /home/ma-user/work/SegmentReduce/build_out/op_kernel/tbe/op_info_cfg/ai_core
+cd /home/ma-user/work/SegmentReduce/build_out/op_kernel && python3 /home/ma-user/work/SegmentReduce/cmake/util/parse_ini_to_json.py /home/ma-user/work/SegmentReduce/build_out/autogen/aic-ascend910b-ops-info.ini /home/ma-user/work/SegmentReduce/build_out/op_kernel/tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+[ 70%] Built target gen_version_info
+/bin/sh: /home/ma-user/work/SegmentReduce/cmake/util/gen_ops_filter.sh: Permission denied
+gmake[2]: *** [op_kernel/CMakeFiles/npu_supported_ops.dir/build.make:74: op_kernel/tbe/op_info_cfg/ai_core/npu_supported_ops.json] Error 126
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake[1]: *** [CMakeFiles/Makefile2:392: op_kernel/CMakeFiles/npu_supported_ops.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+sed -i s/vendor_name=customize/vendor_name=customize/g /home/ma-user/work/SegmentReduce/build_out/scripts/*
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[ 70%] Built target modify_vendor
+
+
+==============check valid for ops info start==============
+==============check valid for ops info end================
+
+
+Compile op info cfg successfully.
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[ 70%] Built target ops_info_gen_ascend910b
+[ 80%] Linking CXX shared library libcust_opapi.so
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_link_script CMakeFiles/cust_opapi.dir/link.txt --verbose=1
+/usr/bin/c++ -fPIC -s -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack -shared -Wl,-soname,libcust_opapi.so -o libcust_opapi.so CMakeFiles/cust_opapi.dir/__/autogen/aclnn_segment_reduce.cpp.o   -L/home/ma-user/Ascend/ascend-toolkit/latest/lib64  -Wl,-rpath,/home/ma-user/Ascend/ascend-toolkit/latest/lib64: -lascendcl -lnnopbase 
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[ 80%] Built target cust_opapi
+[ 90%] Linking CXX shared library libcust_opsproto_rt2.0.so
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_link_script CMakeFiles/cust_op_proto.dir/link.txt --verbose=1
+/usr/bin/c++ -fPIC -s -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack -shared -Wl,-soname,libcust_opsproto_rt2.0.so -o libcust_opsproto_rt2.0.so CMakeFiles/cust_op_proto.dir/segment_reduce.cpp.o CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o   -L/home/ma-user/Ascend/ascend-toolkit/latest/lib64  -Wl,-rpath,/home/ma-user/Ascend/ascend-toolkit/latest/lib64: -lexe_graph -lregister -ltiling_api -Wl,--whole-archive -lrt2_registry -Wl,--no-whole-archive 
+[100%] Linking CXX shared library libcust_opmaster_rt2.0.so
+cd /home/ma-user/work/SegmentReduce/build_out/op_host && /home/ma-user/cmake-3.28.3-linux-aarch64/bin/cmake -E cmake_link_script CMakeFiles/cust_optiling.dir/link.txt --verbose=1
+/usr/bin/c++ -fPIC -s -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack -shared -Wl,-soname,libcust_opmaster_rt2.0.so -o libcust_opmaster_rt2.0.so CMakeFiles/cust_optiling.dir/segment_reduce.cpp.o   -L/home/ma-user/Ascend/ascend-toolkit/latest/lib64  -Wl,-rpath,/home/ma-user/Ascend/ascend-toolkit/latest/lib64: -lnnopbase -lexe_graph -lregister -ltiling_api -Wl,--whole-archive -lrt2_registry -Wl,--no-whole-archive 
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[100%] Built target cust_op_proto
+gmake[2]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+[100%] Built target cust_optiling
+gmake[1]: Leaving directory '/home/ma-user/work/SegmentReduce/build_out'
+gmake: *** [Makefile:156: all] Error 2

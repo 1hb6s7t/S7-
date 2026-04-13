@@ -1,0 +1,21 @@
+Device_id,Level,API Name,Time(us),Count,Avg(us),Min(us),Max(us),Variance
+host,acl,ZerosLike_Tiling,58.35,1,58.35,58.35,58.35,0
+host,acl,aclnnInplaceZero,1970.77,50,39.415,6.87,1512.75,44313.987
+host,acl,aclnnInplaceZeroGetWorkspaceSize,89069.6,1,89069.6,89069.6,89069.6,0
+host,acl,aclnnMode,699.73,50,13.995,7.47,155.41,419.145
+host,acl,aclnnModeGetWorkspaceSize,1166294.46,50,23325.889,1.73,1166050.54,26649380250.364
+host,acl,aclnnModeTiling,34.88,5,6.976,2.09,24.2,74.419
+host,acl,aclrtCreateStreamWithConfig,3052.02,2,1526.01,1406.57,1645.45,14265.914
+host,acl,aclrtCtxSetSysParamOpt,753.15,1,753.15,753.15,753.15,0
+host,acl,aclrtDestroyStreamForce,2530.34,1,2530.34,2530.34,2530.34,0
+host,acl,aclrtFree,17.9,1,17.9,17.9,17.9,0
+host,acl,aclrtGetCurrentContext,4,1,4,4,4,0
+host,acl,aclrtGetDeviceCount,23.14,3,7.713,1.94,11.8,17.626
+host,acl,aclrtMemcpy,129.83,4,32.457,29.68,36.01,6.057
+host,acl,aclrtResetDevice,5.84,1,5.84,5.84,5.84,0
+host,acl,aclrtSetDevice,129.26,1,129.26,129.26,129.26,0
+host,acl,aclrtSetOpExecuteTimeOut,1379.85,1,1379.85,1379.85,1379.85,0
+host,acl,aclrtSetStreamFailureMode,7.95,2,3.975,3.25,4.7,0.526
+host,acl,aclrtSynchronizeDeviceWithTimeout,51.42,3,17.14,4.29,39.12,243.867
+host,acl,aclrtSynchronizeStream,185.81,4,46.452,6.23,101.01,1695.44
+host,node,launch,821.46,100,8.215,3.22,161.25,360.95

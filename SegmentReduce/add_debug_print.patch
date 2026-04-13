@@ -1,0 +1,79 @@
+## 诊断补丁：在 Kernel 中打印 Tiling 参数
+## 用于定位 Case2 的具体输入特征
+
+### 使用方法：
+1. 手动将下面的代码添加到 op_kernel/segment_reduce.cpp 的 segment_reduce 函数开头
+2. 重新编译：./build.sh && ./build.sh install && pip3 install dist/*.whl --force-reinstall
+3. 运行官方测试，观察 Case2 的打印输出
+
+### 添加位置：op_kernel/segment_reduce.cpp 第 327 行附近（segment_reduce 函数开头）
+
+```cpp
+extern "C" __global__ __aicore__ void segment_reduce(
+    GM_ADDR data, GM_ADDR lengths, GM_ADDR indices, GM_ADDR offsets, GM_ADDR initial,
+    GM_ADDR output, GM_ADDR workspace, GM_ADDR tiling) {
+    
+    GET_TILING_DATA(tiling_data, tiling);
+    
+    // ============================================================
+    // 诊断打印：输出 tiling 参数（仅在 block 0 打印一次）
+    // ============================================================
+    if (GetBlockIdx() == 0) {
+        printf("[DEBUG] SegmentReduce Tiling:\n");
+        printf("  totalDataNum=%u\n", tiling_data.totalDataNum);
+        printf("  segmentCount=%u\n", tiling_data.segmentCount);
+        printf("  axisSize=%u\n", tiling_data.axisSize);
+        printf("  axis=%d\n", tiling_data.axis);
+        printf("  reduceType=%d (0=sum,1=mean,2=max,3=min,4=prod)\n", tiling_data.reduceType);
+        printf("  outerNum=%u\n", tiling_data.outerNum);
+        printf("  innerNum=%u\n", tiling_data.innerNum);
+        printf("  bigNum=%u, bigLength=%u, smallLength=%u\n", 
+               tiling_data.bigNum, tiling_data.bigLength, tiling_data.smallLength);
+        printf("  useLengths=%d\n", tiling_data.useLengths);
+        printf("  lengthsStride=%u, offsetsStride=%u\n", 
+               tiling_data.lengthsStride, tiling_data.offsetsStride);
+        printf("  hasInitial=%d\n", tiling_data.hasInitial);
+        printf("  BlockDim=%u\n", GetBlockNum());
+    }
+    // ============================================================
+    
+    TPipe pipe;
+    
+    if (TILING_KEY_IS(1)) {
+        KernelSegmentReduce<DTYPE_DATA> op;
+        op.Init(data, lengths, offsets, initial, output, workspace,
+                tiling_data.totalDataNum, tiling_data.segmentCount,
+                tiling_data.axisSize, tiling_data.reduceType,
+                tiling_data.outerNum, tiling_data.innerNum,
+                tiling_data.bigNum, tiling_data.bigLength, tiling_data.smallLength,
+                tiling_data.useLengths, tiling_data.lengthsStride, tiling_data.offsetsStride,
+                tiling_data.hasInitial, &pipe);
+        op.Process();
+    }
+}
+```
+
+### 预期输出示例：
+```
+[DEBUG] SegmentReduce Tiling:
+  totalDataNum=1000
+  segmentCount=5
+  axisSize=100
+  axis=1
+  reduceType=0 (0=sum,1=mean,2=max,3=min,4=prod)
+  outerNum=10
+  innerNum=1
+  bigNum=5, bigLength=10, smallLength=10
+  useLengths=1
+  lengthsStride=0, offsetsStride=0
+  hasInitial=0
+  BlockDim=5
+```
+
+### 关注重点：
+- **segmentCount vs axisSize**：比例是否异常
+- **outerNum/innerNum**：是否很大（可能溢出）
+- **lengthsStride/offsetsStride**：是否正确判断为 batched
+- **bigNum/smallLength**：多核分配是否合理
+
+根据打印输出，可以针对性地构造本地测试用例复现 Case2。
